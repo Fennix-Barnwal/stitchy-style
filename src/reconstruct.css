@@ -1,0 +1,28 @@
+.rc{background:var(--bone);border-top:1px solid #2C313A;border-bottom:1px solid #2C313A}
+.rc-intro{padding-bottom:12px}
+.rc-wrap{height:520vh}
+.rc-sticky{position:sticky;top:var(--nav-h);height:calc(100svh - var(--nav-h))}
+.rc-static{height:min(86svh,760px)}
+.rc-stage{position:relative;height:100%;overflow:hidden;display:flex;flex-direction:column;background:radial-gradient(ellipse at 50% 55%,#2C313A 0,#1F2329 45%,#141619 100%)}
+.rc-mono{font:700 .68rem 'Space Mono',monospace;letter-spacing:.18em;color:var(--muted)}
+.rc-top{position:relative;z-index:3;display:flex;align-items:center;gap:16px;padding:14px var(--pad)}
+.rc-bar{flex:1;height:3px;background:#2C313A;border-radius:2px;overflow:hidden;display:block}
+.rc-bar i{display:block;height:100%;background:var(--acid)}
+.rc-word{position:absolute;left:0;right:0;top:12%;text-align:center;font-family:'Anton',sans-serif;font-size:clamp(7rem,26vw,24rem);line-height:.9;color:transparent;-webkit-text-stroke:2px rgba(242,239,233,.09);pointer-events:none;z-index:0}
+.rc-svg{position:relative;z-index:1;flex:1;min-height:0;width:100%;overflow:visible}
+.rc-cap{position:relative;z-index:3;display:grid;gap:2px;padding:6px var(--pad) 16px;max-width:560px}
+.rc-cap b{font-family:'Anton',sans-serif;font-weight:400;font-size:1.5rem;letter-spacing:.05em;color:var(--acid)}
+.rc-cap span{font-size:.92rem;color:#B9BFC9}
+.rc-final{position:absolute;left:0;right:0;bottom:92px;z-index:4;display:grid;justify-items:center;gap:14px;text-align:center;padding:0 var(--pad);pointer-events:none}
+.rc-final h3{font-size:clamp(1.8rem,5.4vw,4rem);line-height:.95;text-shadow:0 2px 24px #141619}
+.rc-final em{color:var(--acid);font-style:normal}
+.rc-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;pointer-events:auto}
+.rc-hint{position:absolute;right:var(--pad);bottom:20px;z-index:3}
+.rc-steps{position:absolute;right:var(--pad);bottom:16px;z-index:5;display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;max-width:60%}
+.rc-steps .chip{font-size:.72rem;padding:6px 10px}
+@media(max-width:700px){
+  .rc-wrap{height:420vh}
+  .rc-final{bottom:112px}.rc-cap{padding-bottom:10px}
+  .rc-steps{position:static;max-width:none;padding:0 var(--pad) 14px;justify-content:flex-start}
+  .rc-hint{display:none}
+}
