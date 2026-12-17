@@ -1,5 +1,0 @@
-{
-  "functions": {
-    "api/threadi.js": { "maxDuration": 60 }
-  }
-}
